@@ -1,0 +1,14 @@
+name: weekly link check
+on:
+  schedule: [{cron: '0 6 * * 1'}]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/build.py
+      - run: python tools/check_links.py
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        with: {name: link-report, path: reports/link-report.json}

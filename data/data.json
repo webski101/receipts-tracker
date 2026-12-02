@@ -1,0 +1,2637 @@
+{
+ "meta": {
+  "title": "Receipts: American Political Corruption Tracker",
+  "poidh_bounty": "https://poidh.xyz/base/bounty/1577",
+  "coverage_start": "2025-01-20",
+  "links_checked": "2026-12-03",
+  "license": "Dataset CC0; code MIT. Excerpts and headlines belong to their publishers; every entry links to the original.",
+  "status_definitions": {
+   "Documented fact": "A verifiable event or record (a filing, order, pardon, payment, contract, indictment). It is not a finding of wrongdoing.",
+   "Official finding": "A government watchdog, inspector general or ethics body concluded something after review.",
+   "Court ruling": "A judge ruled on the matter. Rulings are about law, not guilt.",
+   "Ongoing investigation": "An official probe, complaint-driven or watchdog review, is open. No conclusion yet.",
+   "Allegation": "A claim by a reporter, whistleblower, lawmaker or watchdog group that has not been proven or adjudicated."
+  }
+ },
+ "entries": [
+  {
+   "id": "ev-001",
+   "date": "2025-01-20",
+   "headline": "Trump pardons January 6 defendants on day one",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Donald Trump",
+    "Oath Keepers",
+    "Proud Boys",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "",
+   "source": {
+    "publisher": "The White House",
+    "title": "Granting Pardons And Commutation Of Sentences For Certain Offenses Relating To The Events At Or Near The United States Capitol On January 6, 2021",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/01/granting-pardons-and-commutation-of-sentences-for-certain-offenses-relating-to-the-events-at-or-near-the-united-states-capitol-on-january-6-2021/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-002",
+   "date": "2025-01-20",
+   "headline": "Order strips clearances from former officials who criticized him",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Donald Trump",
+    "Intelligence community"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "",
+   "source": {
+    "publisher": "The White House",
+    "title": "Holding Former Government Officials Accountable For Election Interference And Improper Disclosure Of Sensitive Governmental Information",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/01/holding-former-government-officials-accountablefor-election-interference-and-improper-disclosure-of-sensitive-governmental-information/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-003",
+   "date": "2025-01-20",
+   "headline": "EO 14148 rescinds the Biden ethics pledge for appointees",
+   "status": "Documented fact",
+   "category": "Ethics rules",
+   "entities": [
+    "Donald Trump",
+    "The White House"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "On January 20, 2025, President Trump signed Executive Order 14148 rescinding a series of “Harmful Executive Orders and Actions” of the Biden Administration, including provisions affecting federal ethics and the census count.…",
+   "source": {
+    "publisher": "COSSA",
+    "title": "President Trump Rescinds Executive Orders Impacting Executive Personnel Ethics Commitments and Census Parameters | COSSA",
+    "url": "https://cossa.org/president-trump-rescinds-executive-orders-impacting-executive-personnel-ethics-commitments-and-census-parameters/?ref=readtangle.com",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-004",
+   "date": "2025-01-29",
+   "headline": "Meta pays $25M to settle Trump's account-suspension suit",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "Meta"
+   ],
+   "amount_usd": 25000000,
+   "excerpt": "Facebook parent company Meta has agreed to pay $25 million to settle a lawsuit filed by President Donald Trump against the company after it suspended his accounts following the Jan. 6, 2021, attack on the Capitol, according to three people familiar with the matter.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Meta agrees to pay $25 million settlement to Trump over Jan. 6 suspension lawsuit",
+    "url": "https://www.pbs.org/newshour/politics/meta-agrees-to-pay-25-million-settlement-to-trump-over-jan-6-suspension-lawsuit",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-005",
+   "date": "2025-02-07",
+   "headline": "Judge orders fired whistleblower-agency head reinstated",
+   "status": "Court ruling",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Donald Trump",
+    "Hampton Dellinger",
+    "Office of Special Counsel"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A federal judge has ordered the fired head of the federal agency dedicated to protecting whistleblowers to be reinstated while a court fight continues over his removal by President Donald Trump.",
+   "source": {
+    "publisher": "Associated Press (via KSAT)",
+    "title": "Judge orders fired head of whistleblower agency reinstated while fight continues over Trump removal",
+    "url": "https://gmg-ksat-prod.cdn.arcpublishing.com/news/politics/2025/02/10/head-of-agency-that-protects-whistleblowers-sues-trump-over-firing/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-006",
+   "date": "2025-02-07",
+   "headline": "Trump moves to remove the FEC chair",
+   "status": "Documented fact",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Donald Trump",
+    "Ellen Weintraub",
+    "Federal Election Commission"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The president moved to fire the Democratic chair of the Federal Election Commission, opening the door to weaponizing the agency for political ends.",
+   "source": {
+    "publisher": "Brennan Center for Justice",
+    "title": "Trump Targets Independent Campaign Finance Watchdog in Latest Ouster | Brennan Center for Justice",
+    "url": "https://www.brennancenter.org/our-work/analysis-opinion/trump-targets-independent-campaign-finance-watchdog-latest-ouster",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-007",
+   "date": "2025-02-10",
+   "headline": "Order pauses Foreign Corrupt Practices Act enforcement",
+   "status": "Documented fact",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "Donald Trump",
+    "Pam Bondi",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Trump issued an Executive Order directing Attorney General Pamela Bondi to pause Foreign Corrupt Practices Act enforcement for 180 days pending the issuance of revised enforcement guidelines by the DOJ.",
+   "source": {
+    "publisher": "Cleary Gottlieb",
+    "title": "President Trump Issues Executive Order  Pausing FCPA Enforcement | Publications | Cleary Gottlieb",
+    "url": "https://www.clearygottlieb.com/news-and-insights/publication-listing/president-trump-issues-executive-order-pausing-fcpa-enforcement",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-008",
+   "date": "2025-02-10",
+   "headline": "Three top prosecutors resign over order to drop Adams case",
+   "status": "Documented fact",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "Eric Adams",
+    "Pam Bondi",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The acting U.S. attorney for the Southern District of New York and two top Justice Department officials in Washington, D.C., resigned after the case against New York City's mayor war order dropped.",
+   "source": {
+    "publisher": "NPR (via WHRO)",
+    "title": "3 top U.S. prosecutors resign over order to drop NYC Mayor Eric Adams corruption case",
+    "url": "https://www.whro.org/2025-02-13/3-top-u-s-prosecutors-resign-over-order-to-drop-nyc-mayor-eric-adams-corruption-case",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-009",
+   "date": "2025-02-11",
+   "headline": "Special Counsel: FEMA directive to skip Trump-sign homes broke the Hatch Act",
+   "status": "Official finding",
+   "category": "Misuse of office",
+   "entities": [
+    "FEMA",
+    "FEMA employee",
+    "Office of Special Counsel"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Office of the Special Counsel has found a Federal Emergency Management Agency (FEMA) employee’s directive to avoid houses with Trump campaign signs during Hurricane Milton violated Hatch Act prohi...",
+   "source": {
+    "publisher": "Yahoo News",
+    "title": "FEMA employee violated Hatch Act with directive to skip homes with Trump signs, OSC says",
+    "url": "https://www.yahoo.com/news/fema-employee-violated-hatch-act-193540996.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-010",
+   "date": "2025-02-20",
+   "headline": "DOJ drops immigrant-hiring case against SpaceX",
+   "status": "Documented fact",
+   "category": "Conflicts of interest",
+   "entities": [
+    "Elon Musk",
+    "SpaceX",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "By Luc Cohen (Reuters) – The U.S. Department of Justice on Thursday said it would drop a case accusing Elon Musk’s space technology company SpaceX of refusing to hire certain immigrants. The Justice Department last month signaled it could back away from the case, brought during Democratic…",
+   "source": {
+    "publisher": "Reuters (via SRN News)",
+    "title": "US says it will drop immigration case against SpaceX",
+    "url": "https://srnnews.com/us-says-it-will-drop-immigration-case-against-spacex/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-011",
+   "date": "2025-02-21",
+   "headline": "Judge extends block on DOGE access to Treasury payment systems",
+   "status": "Court ruling",
+   "category": "Conflicts of interest",
+   "entities": [
+    "DOGE",
+    "Elon Musk",
+    "U.S. Treasury"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The order prevents Elon Musk surrogates from accessing payment records, systems and data.",
+   "source": {
+    "publisher": "FedScoop",
+    "title": "Block on DOGE access to Treasury systems extended by federal judge",
+    "url": "https://fedscoop.com/treasury-payments-systems-doge-judge-ruling/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-012",
+   "date": "2025-03-02",
+   "headline": "Judge rules removal of Special Counsel was unlawful",
+   "status": "Court ruling",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Donald Trump",
+    "Hampton Dellinger",
+    "Office of Special Counsel"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The head of a federal watchdog agency must remain in his job, a judge in Washington ruled on Saturday, saying President Donald Trump's bid to remove the special counsel was unlawful.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Judge rules Trump's bid to oust head of whistleblower agency was unlawful",
+    "url": "https://www.pbs.org/newshour/politics/judge-rules-trumps-bid-to-oust-head-of-whistleblower-agency-was-unlawful",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-013",
+   "date": "2025-03-18",
+   "headline": "Judge: Musk's USAID shutdown likely unconstitutional",
+   "status": "Court ruling",
+   "category": "Conflicts of interest",
+   "entities": [
+    "DOGE",
+    "Elon Musk",
+    "USAID"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The judge wrote: \"Musk made the decisions to shutdown USAID's headquarters and website even though he lacked the authority to make that decision.\" What does that mean for the agency's future?",
+   "source": {
+    "publisher": "NPR (via WAMC)",
+    "title": "A federal judge says the USAID shutdown likely violated the Constitution",
+    "url": "https://www.wamc.org/2025-03-18/a-federal-judge-says-the-usaid-shutdown-likely-violated-the-constitution",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-014",
+   "date": "2025-03-25",
+   "headline": "Full pardon for Devon Archer",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Devon Archer",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "",
+   "source": {
+    "publisher": "The White House",
+    "title": "Executive Grant of Clemency for Devon Archer",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/03/executive-grant-of-clemency-for-devon-archer/?query-11-page=3",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-015",
+   "date": "2025-03-27",
+   "headline": "Pardon for Nikola founder and Trump donor Trevor Milton",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Nikola",
+    "Trevor Milton"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The founder of an electric car start-up sentenced to prison for exaggerating the potential of his technology has been pardoned by President Donald Trump, potentially wiping out hundreds of millions of dollars in restitution that prosecutors were seeking for bamboozled investors.",
+   "source": {
+    "publisher": "Associated Press (via WDIV)",
+    "title": "Convicted of bilking investors, Nikola founder and Trump donor gets a presidential pardon",
+    "url": "https://gmg-wdiv-prod.cdn.arcpublishing.com/news/politics/2025/03/28/convicted-founder-of-electric-vehicle-startup-nikola-pardoned-by-trump/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-016",
+   "date": "2025-04-02",
+   "headline": "Judge dismisses the Eric Adams corruption case",
+   "status": "Court ruling",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "Eric Adams",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A federal judge dismissed New York City Mayor Eric Adams’ corruption case on Wednesday, acquiescing to the Justice Department's extraordinary request to set aside criminal charges so the Democrat could help with President Donald Trump’s immigration crackdown.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Federal judge dismisses corruption case against New York City Mayor Eric Adams",
+    "url": "https://www.pbs.org/newshour/amp/nation/federal-judge-dismisses-corruption-case-against-new-york-city-mayor-eric-adams",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-017",
+   "date": "2025-04-04",
+   "headline": "Federal probe of Texas AG Ken Paxton ends without charges",
+   "status": "Documented fact",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "Ken Paxton",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The federal criminal investigation was the most serious legal threat the once-embattled Republican faced. With the probe now over, Paxton is gearing up to likely challenge U.S. Sen. John Cornyn in 2026.",
+   "source": {
+    "publisher": "ProPublica",
+    "title": "Ken Paxton Won’t Face Federal Corruption Charges, Gaining Momentum for Likely Senate Run",
+    "url": "https://www.propublica.org/article/ken-paxton-corruption-probe-justice-department-senate-race",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-018",
+   "date": "2025-04-08",
+   "headline": "Trump's \"great time to buy\" post hours before the tariff pause draws insider-trading accusations",
+   "status": "Allegation",
+   "category": "Insider trading questions",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "US president posted it was ‘a great time to buy’ on social media just hours before pausing tariff impositions",
+   "source": {
+    "publisher": "The Guardian",
+    "title": "Trump ignites ‘insider trading’ accusations after global tariffs U-turn | Donald Trump",
+    "url": "https://www.theguardian.com/us-news/2025/apr/10/donald-trump-ignites-insider-trading-accusations-after-global-tariffs-u-turn",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-019",
+   "date": "2025-04-08",
+   "headline": "Financial disclosure shows hundreds of trades the day before the tariff pause",
+   "status": "Documented fact",
+   "category": "Insider trading questions",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A close look at Trump’s latest financial disclosure reveals how he turned tariffs into a get-rich-quick scheme.",
+   "source": {
+    "publisher": "The New Republic",
+    "title": "Trump Made Hundreds of Stock Trades One Day Before Pausing Tariffs | The New Republic",
+    "url": "https://newrepublic.com/post/212676/trump-stock-trades-one-day-before-tariffs-pause",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-020",
+   "date": "2025-04-09",
+   "headline": "Judge: White House cannot bar AP reporter in retaliation",
+   "status": "Court ruling",
+   "category": "Press & speech",
+   "entities": [
+    "Associated Press",
+    "Trevor McFadden"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "U.S.. District Judge Trevor N. McFadden, an appointee of Donald Trump, ruled that the government can't retaliate against the AP's decision not to follow the president's executive order to rename the Gulf of Mexico.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "AP wins access to White House events after judge rules government can't bar its journalists",
+    "url": "https://www.pbs.org/newshour/politics/ap-wins-access-to-white-house-events-after-judge-rules-government-cant-bar-its-journalists",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-021",
+   "date": "2025-04-16",
+   "headline": "Judge finds probable cause for contempt over deportation flights",
+   "status": "Court ruling",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "James Boasberg",
+    "Trump administration"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The move by U.S. District Judge James E. Boasberg marks an escalation in a battle between the judicial and executives branches of government over a president’s powers to carry out key White House priorities.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Judge finds probable cause to hold Trump administration in contempt for violating deportation order",
+    "url": "https://www.pbs.org/newshour/politics/judge-finds-probable-cause-to-hold-trump-administration-in-contempt-for-violating-deportation-order",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-022",
+   "date": "2025-04-17",
+   "headline": "ICE sole-sources $30M deportation software to Palantir",
+   "status": "Documented fact",
+   "category": "Contracts & procurement",
+   "entities": [
+    "ICE",
+    "Palantir",
+    "Peter Thiel"
+   ],
+   "amount_usd": 30000000,
+   "excerpt": ": Only Peter Thiel-backed biz can pull off $30M IT deal, apparently",
+   "source": {
+    "publisher": "The Register",
+    "title": "Palantir to build software solution to help US deportation",
+    "url": "https://www.theregister.com/on-prem/2025/04/21/palantir-to-build-software-solution-to-help-us-deportation/822294?td=readmore",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-023",
+   "date": "2025-04-17",
+   "headline": "Tech firms tied to ICE contracts sharply raise federal lobbying",
+   "status": "Documented fact",
+   "category": "Lobbying & access",
+   "entities": [
+    "ICE",
+    "OpenSecrets",
+    "Palantir"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Tech companies tied to ICE operations, like Palantir, have sharply increased federal lobbying as the Trump admin has steered contracts their way.",
+   "source": {
+    "publisher": "OpenSecrets",
+    "title": "Tech firms triple lobbying expenditures while raking in millions from ICE contracts  • OpenSecrets",
+    "url": "https://www.opensecrets.org/news/2026/04/palantir-axon-parsons-triple-lobbying-expenditures-while-raking-in-millions-from-ice-contracts",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-024",
+   "date": "2025-04-23",
+   "headline": "Top $TRUMP holders offered a dinner with the president",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "$TRUMP meme coin",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Trump is hosting an exclusive dinner tonight for the largest investors in the $TRUMP meme coin, putting the murky world of cryptocurrencies on a collision course with White House ethics.",
+   "source": {
+    "publisher": "NPR (via WAMC)",
+    "title": "Raising ethics questions, top Trump meme coin investors to dine with president tonight",
+    "url": "https://www.wamc.org/2025-05-22/raising-ethics-questions-top-trump-meme-coin-investors-to-dine-with-president-tonight",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-025",
+   "date": "2025-04-30",
+   "headline": "Trump company strikes Qatar golf-resort deal",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Dar Global",
+    "Trump Organization"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Trump family company has struck a deal for a luxury golf resort in Qatar.",
+   "source": {
+    "publisher": "Associated Press (via KSAT)",
+    "title": "Trump company strikes Qatari golf resort deal in a sign it's not holding back from foreign business",
+    "url": "https://gmg-ksat-prod.cdn.arcpublishing.com/news/politics/2025/04/30/trump-company-strikes-qatari-golf-resort-deal-in-a-sign-its-not-holding-back-from-foreign-business/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-026",
+   "date": "2025-05-01",
+   "headline": "UAE fund to use Trump-family stablecoin for $2B investment",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Eric Trump",
+    "MGX",
+    "World Liberty Financial"
+   ],
+   "amount_usd": 2000000000,
+   "excerpt": "The UAE is planning to spend $2bn (£1.5bn) on one of Donald Trump’s cryptocurrencies in a move that has triggered accusations of a conflict of interest.",
+   "source": {
+    "publisher": "Yahoo Finance",
+    "title": "UAE funnels $2bn into Trump’s cryptocurrency",
+    "url": "https://finance.yahoo.com/news/uae-funnels-2bn-trump-cryptocurrency-093108539.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-027",
+   "date": "2025-05-02",
+   "headline": "Judge strikes down order targeting Perkins Coie",
+   "status": "Court ruling",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Beryl Howell",
+    "Perkins Coie"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "U.S. District Judge Beryl Howell, who called the executive order an attack on the American judicial system, said Trump's directive “violates the Constitution and is thus null and void.”",
+   "source": {
+    "publisher": "NBC News",
+    "title": "Judge strikes down Trump order targeting Perkins Coie law firm",
+    "url": "https://www.nbcnews.com/politics/trump-administration/judge-strikes-trump-order-targeting-perkins-coie-law-firm-rcna204564",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-028",
+   "date": "2025-05-11",
+   "headline": "Qatar offers a Boeing 747 jet for Trump's use",
+   "status": "Documented fact",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Donald Trump",
+    "Qatar government"
+   ],
+   "amount_usd": 400000000,
+   "excerpt": "President Donald Trump announced that the Persian Gulf emirate of Qatar was giving the United States a Boeing 747-8 jet to replace the aging Air Force One aircrafts used by the president. But the proposed gift has raised a maelstrom of legal questions from Democrats, who say the gift would need…",
+   "source": {
+    "publisher": "FactCheck.org",
+    "title": "Unwrapping Qatar's $400 Million Winged Gift to Trump",
+    "url": "https://www.factcheck.org/2025/05/unwrapping-qatars-400-million-winged-gift-to-trump/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-029",
+   "date": "2025-05-11",
+   "headline": "Ethics experts say the Qatar jet raises Foreign Emoluments Clause questions",
+   "status": "Allegation",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Donald Trump",
+    "Qatar government"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Experts tell NPR the gift violates the Foreign Emoluments Clause and raises questions about what Qatar might expect from Trump in return. It's not clear whether critics in Congress can stop it from happening.",
+   "source": {
+    "publisher": "NPR (via WHRO)",
+    "title": "Ethics experts worry about the implications of Trump accepting Qatar's luxury plane",
+    "url": "https://www.whro.org/2025-05-12/ethics-experts-worry-about-the-implications-of-trump-accepting-qatars-luxury-plane",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-030",
+   "date": "2025-05-21",
+   "headline": "Pentagon accepts the Qatari 747",
+   "status": "Documented fact",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Department of Defense",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Pentagon says it will \"work to ensure proper security measures\" on the aircraft.",
+   "source": {
+    "publisher": "HuffPost",
+    "title": "Defense Department Accepts Boeing 747 From Qatar For Trump's Use | HuffPost Latest News",
+    "url": "https://www.huffpost.com/entry/defense-department-accepts-boeing-747-from-qatar-for-trumps-use_n_682e2274e4b05544a320173c",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-031",
+   "date": "2025-05-22",
+   "headline": "Guardian: many meme-coin dinner buyers lost millions",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "$TRUMP meme coin",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Meme coin buyers may have gotten dinner with president, but they lost millions, Guardian analysis reveals",
+   "source": {
+    "publisher": "The Guardian",
+    "title": "Trump to host dinner for top holders of his crypto token – although many lost money with it | Donald Trump",
+    "url": "https://www.theguardian.com/us-news/2025/may/22/trump-crypto-sweepstakes-dinner",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-032",
+   "date": "2025-05-27",
+   "headline": "Judge strikes down order targeting WilmerHale",
+   "status": "Court ruling",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Donald Trump",
+    "WilmerHale"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A federal judge on Tuesday struck down an executive order signed by President Donald Trump earlier this year targeting the elite law firm WilmerHale, becoming the latest jurist to permanently block en...",
+   "source": {
+    "publisher": "Yahoo News",
+    "title": "Judge strikes down executive order targeting WilmerHale in latest blow to Trump’s retaliation against major law firms",
+    "url": "https://www.yahoo.com/news/judge-strikes-down-executive-order-222220673.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-033",
+   "date": "2025-05-28",
+   "headline": "Trump grants clemency to 26 people in one day",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Reality-television hosts, former politicians and a rapper are among those who also received pardons and commutations.",
+   "source": {
+    "publisher": "The Wall Street Journal",
+    "title": "Trump Grants Clemency to 26 People, Including Former Gang Leader",
+    "url": "https://www.wsj.com/us-news/trump-grants-clemency-to-over-two-dozen-including-former-gang-leader-7423af53",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-034",
+   "date": "2025-05-28",
+   "headline": "Pardons for Todd and Julie Chrisley",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Julie Chrisley",
+    "Todd Chrisley"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Donald Trump on Wednesday signed pardons for reality TV stars Julie and Todd Chrisley.",
+   "source": {
+    "publisher": "Associated Press (via WPGA)",
+    "title": "Trump pardons Julie and Todd Chrisley, reality TV stars convicted in 2022 of fraud and tax evasion",
+    "url": "https://www.wpganews.com/2025/05/28/trump-pardons-julie-todd-chrisley-reality-tv-stars-convicted-2022-fraud-tax-evasion/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-035",
+   "date": "2025-05-29",
+   "headline": "Pardon flurry includes campaign contributors",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Donald Trump has handed out a flurry of pardons in recent weeks, including some to his political and financial supporters.",
+   "source": {
+    "publisher": "ABC News (Good Morning America)",
+    "title": "Trump's flurry of pardons include some to campaign contributors - Good Morning America",
+    "url": "https://www.goodmorningamerica.com/news/story/trumps-flurry-pardons-include-campaign-contributors-122313284",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-036",
+   "date": "2025-06-01",
+   "headline": "Musk leaves, but over 100 DOGE staffers remain across agencies",
+   "status": "Documented fact",
+   "category": "Conflicts of interest",
+   "entities": [
+    "DOGE",
+    "Elon Musk"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The world’s richest man is leaving a network of acolytes embedded inside nearly every federal agency.",
+   "source": {
+    "publisher": "Government Executive",
+    "title": "The DOGE 100: Musk is out, but more than 100 of his followers remain to implement Trump’s blueprint - Government Executive",
+    "url": "https://www.govexec.com/management/2025/06/doge-100-musk-out-more-100-his-followers-remain-implement-trumps-blueprint/405966/?oref=ge-topic-lander-top-story",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-037",
+   "date": "2025-06-04",
+   "headline": "Sen. Warren says Musk used DOGE role to benefit himself",
+   "status": "Allegation",
+   "category": "Conflicts of interest",
+   "entities": [
+    "DOGE",
+    "Elizabeth Warren",
+    "Elon Musk",
+    "Tesla"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Elon Musk's actions in the White House violated norms \"at an astonishing pace\" for government workers, Elizabeth Warren's office said in a report.",
+   "source": {
+    "publisher": "Yahoo News",
+    "title": "Elizabeth Warren: Elon Musk abused DOGE gig to benefit himself, Tesla, and his other companies more than 100 times",
+    "url": "https://www.yahoo.com/news/elon-musk-abused-doge-gig-142605180.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-038",
+   "date": "2025-06-06",
+   "headline": "Supreme Court grants DOGE access to Social Security records",
+   "status": "Court ruling",
+   "category": "Conflicts of interest",
+   "entities": [
+    "DOGE",
+    "Social Security Administration"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The order, for now, overturns actions that limited DOGE's access to sensitive private information. In a separate case, the court said DOGE did not have to share internal records with a watchdog group.",
+   "source": {
+    "publisher": "NPR (via WHRO)",
+    "title": "Supreme Court grants DOGE access to confidential Social Security records",
+    "url": "https://www.whro.org/2025-06-06/supreme-court-grants-doge-access-to-confidential-social-security-records",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-039",
+   "date": "2025-06-16",
+   "headline": "Trump family launches a mobile phone company",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Trump Mobile",
+    "Trump family"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Trump family company says it's launching a mobile phone company, the latest in a string of ventures that have been announced while Donald Trump is in the White House.",
+   "source": {
+    "publisher": "Associated Press (via WVLT)",
+    "title": "The Trump family launches a mobile phone company",
+    "url": "https://www.wvlt.tv:443/2025/06/16/trump-family-launches-mobile-phone-company/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-040",
+   "date": "2025-06-24",
+   "headline": "DOJ whistleblower says senior officials urged defying courts",
+   "status": "Allegation",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "Emil Bove",
+    "Erez Reuveni",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Former DOJ attorney Erez Reuveni says he was fired after pushing back on orders from top officials, including Emil Bove, to defy court rulings.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Justice Dept. whistleblower details senior officials' efforts to stonewall judges, ignore decisions",
+    "url": "https://www.cbsnews.com/news/justice-dept-whistleblower-erez-reuveni-emil-bove",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-041",
+   "date": "2025-06-30",
+   "headline": "ProPublica: Noem took a cut of political donations in 2023",
+   "status": "Allegation",
+   "category": "Donors & access",
+   "entities": [
+    "Kristi Noem"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A new report suggests Homeland Security Secretary Kristi Noem supplemented her income while serving as South Dakota governor.",
+   "source": {
+    "publisher": "South Dakota Public Broadcasting",
+    "title": "ProPublica report: Noem took cut of political donations in 2023 | SDPB",
+    "url": "https://www.sdpb.org/politics/2025-06-30/propublica",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-042",
+   "date": "2025-07-02",
+   "headline": "Paramount pays $16M to settle Trump's 60 Minutes suit",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "CBS",
+    "Donald Trump",
+    "Paramount"
+   ],
+   "amount_usd": 16000000,
+   "excerpt": "NEW YORK (AP) — In a case seen as a challenge to American free-speech principles, Paramount has agreed to pay $16 million to settle a lawsuit by",
+   "source": {
+    "publisher": "Associated Press",
+    "title": "Paramount will pay $16 million in settlement with Trump over '60 Minutes' interview | The Associated Press",
+    "url": "https://www.ap.org/news-highlights/spotlights/2025/paramount-will-pay-16-million-in-settlement-with-trump-over-60-minutes-interview/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-043",
+   "date": "2025-07-03",
+   "headline": "WSJ: Guilfoyle texts show donor ask tied to administration access",
+   "status": "Allegation",
+   "category": "Donors & access",
+   "entities": [
+    "Kimberly Guilfoyle"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Text messages with a MAGA ally show Guilfoyle seeking funds and offering access to top administration officials before becoming ambassador to Greece.",
+   "source": {
+    "publisher": "The Wall Street Journal",
+    "title": "Exclusive | ‘Honey Please’: Kimberly Guilfoyle Pushed Donor to Wire $100,000 to Her Amex Account",
+    "url": "https://www.wsj.com/politics/policy/guilfoyle-amex-donor-100-000-0e02cdc3",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-044",
+   "date": "2025-07-23",
+   "headline": "Court: administration broke the law withholding Head Start funds",
+   "status": "Court ruling",
+   "category": "Misuse of office",
+   "entities": [
+    "Head Start"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Head Start serves low-income children through grants for nutritional, health and educational services.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Trump administration violated the law by withholding some Head Start funds, congressional watchdog finds",
+    "url": "https://www.cbsnews.com/news/trump-head-start-funds-congressional-watchdog",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-045",
+   "date": "2025-07-24",
+   "headline": "FCC clears Paramount-Skydance merger after the Trump settlement",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "FCC",
+    "Paramount",
+    "Skydance"
+   ],
+   "amount_usd": 8000000000,
+   "excerpt": "The $8 billion deal's green light comes after CBS reached a $16 million settlement with Donald Trump over his lawsuit against \"60 Minutes\"",
+   "source": {
+    "publisher": "TheWrap",
+    "title": "FCC Clears Paramount-Skydance Merger",
+    "url": "https://www.thewrap.com/fcc-paramount-skydance-merger-approved/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-046",
+   "date": "2025-07-29",
+   "headline": "DOJ moves to dismiss fraud charges against Trump donor",
+   "status": "Documented fact",
+   "category": "DOJ & enforcement",
+   "entities": [
+    "Andrew Wiederhorn",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Justice Department has moved to dismiss corporate fraud charges against Andrew Wiederhorn, a Trump donor who is founder and chairman of restaurant franchisor FAT Brands Inc.",
+   "source": {
+    "publisher": "Bloomberg Law",
+    "title": "Trump Donor, Fatburger Franchisor Gets Case Dropped by DOJ (2)",
+    "url": "https://news.bloomberglaw.com/daily-labor-report/doj-drops-fraud-case-against-trump-donor-ex-fatburger-executive",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-047",
+   "date": "2025-07-31",
+   "headline": "Trump announces $200M White House ballroom",
+   "status": "Documented fact",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Donald Trump",
+    "White House"
+   ],
+   "amount_usd": 200000000,
+   "excerpt": "It will be the latest change introduced to what’s known as the “people’s house” since the Republican president returned to office in January.",
+   "source": {
+    "publisher": "New York Post",
+    "title": "Trump announces $200M White House ballroom construction starting in September",
+    "url": "https://nypost.com/2025/07/31/us-news/construction-on-200-million-white-house-ballroom-to-begin-in-september/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-048",
+   "date": "2025-08-02",
+   "headline": "Trump fires BLS chief after weak jobs report",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Bureau of Labor Statistics",
+    "Erika McEntarfer"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Trump said he ordered his administration to fire Bureau of Labor Statistics Commissioner Erika McEntarfer after the July jobs report.",
+   "source": {
+    "publisher": "Yahoo News",
+    "title": "Trump fires labor statistics chief after disappointing job numbers",
+    "url": "https://www.yahoo.com/news/articles/trump-fires-labor-statistics-chief-193206521.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-049",
+   "date": "2025-08-06",
+   "headline": "Apple CEO gifts Trump a gold-base plaque",
+   "status": "Documented fact",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Apple",
+    "Tim Cook"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Apple CEO Tim Cook gifted President Donald Trump a plaque made of glass manufactured in Corning’s Harrodsburg, Kentucky, which he announced would be the cover glass on all iPhones and Apple Watches soon.",
+   "source": {
+    "publisher": "CNN",
+    "title": "Apple CEO gifts Trump plaque with 24K gold base",
+    "url": "https://www.cnn.com/2025/08/06/politics/video/tim-cook-oval-office-trump-gift-gold-vrtc",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-050",
+   "date": "2025-08-06",
+   "headline": "Apple pledges $600B in US investment as its Trump relationship recovers",
+   "status": "Documented fact",
+   "category": "Donors & access",
+   "entities": [
+    "Apple",
+    "Tim Cook"
+   ],
+   "amount_usd": 600000000000,
+   "excerpt": "It’s been a rocky few months for Apple, but it appears its relationship with Trump is back on solid footing, for now.",
+   "source": {
+    "publisher": "Yahoo Finance",
+    "title": "Apple is back on Trump's good side. The cost? $600 billion.",
+    "url": "https://finance.yahoo.com/news/apple-is-back-on-trumps-good-side-the-cost-600-billion-113413035.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-051",
+   "date": "2025-08-08",
+   "headline": "IRS commissioner removed after clash over taxpayer data",
+   "status": "Documented fact",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Billy Long",
+    "IRS"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Trump removed Billy Long from post months after agency said it couldn’t release information on some taxpayers",
+   "source": {
+    "publisher": "The Guardian",
+    "title": "IRS commissioner’s removal reportedly over clash on undocumented immigrant data | Trump administration",
+    "url": "https://www.theguardian.com/us-news/2025/aug/09/billy-long-irs-removal-immigrant-data-trump",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-052",
+   "date": "2025-08-11",
+   "headline": "US to take 15% of Nvidia and AMD chip sales to China",
+   "status": "Documented fact",
+   "category": "Deals & revenue sharing",
+   "entities": [
+    "AMD",
+    "Donald Trump",
+    "Nvidia"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Nvidia and AMD have agreed to share 15% of their revenues from chip sales to China with the U.S. government, as part of a deal to secure export licenses",
+   "source": {
+    "publisher": "Associated Press",
+    "title": "US will get a 15% cut of Nvidia and AMD chip sales to China under a new, unusual agreement | The Associated Press",
+    "url": "https://www.ap.org/news-highlights/spotlights/2025/us-will-get-a-15-cut-of-nvidia-and-amd-chip-sales-to-china-under-a-new-unusual-agreement/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-053",
+   "date": "2025-08-26",
+   "headline": "Whistleblower: DOGE put Social Security data on a risky server",
+   "status": "Allegation",
+   "category": "Misuse of office",
+   "entities": [
+    "DOGE",
+    "Social Security Administration"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Department of Government Efficiency put Social Security numbers and other sensitive data on a vulnerable server, a new whistleblower complaint alleges.",
+   "source": {
+    "publisher": "NBC News",
+    "title": "DOGE put Social Security numbers and other data on a risky server, whistleblower alleges",
+    "url": "https://www.nbcnews.com/news/rcna227259",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-054",
+   "date": "2025-09-01",
+   "headline": "Trump family reaps $5B on World Liberty token launch",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Trump family",
+    "World Liberty Financial"
+   ],
+   "amount_usd": 5000000000,
+   "excerpt": "The Trump family secured a $5 billion windfall on Monday as trading of a digital token belonging to its primary cryptocurrency venture, World Liberty Financial, opened.",
+   "source": {
+    "publisher": "ABC News",
+    "title": "Trump family profits from launch of World Liberty Financial crypto token",
+    "url": "https://abcnews.com/US/trump-family-profits-launch-world-liberty-financial-crypto/story?id=125179318",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-055",
+   "date": "2025-09-03",
+   "headline": "Judge: Harvard funding freeze was unlawful",
+   "status": "Court ruling",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Harvard University"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The decision from U.S. District Judge Allison Burroughs is a massive victory for Harvard University.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Judge rules Trump administration's funding freeze against Harvard was unlawful",
+    "url": "https://www.cbsnews.com/news/judge-rules-trump-administrations-funding-freeze-for-harvard-was-unlawful/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-056",
+   "date": "2025-09-05",
+   "headline": "Trump picks his Doral resort for the 2026 G20",
+   "status": "Documented fact",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Donald Trump",
+    "Trump National Doral"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Trump, fulfilling a plan he proposed in his first term, announced the U.S. will host the 2026 G20 summit at his resort in Doral, Florida.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Trump announces plans to host 2026 G20 summit at his Doral resort",
+    "url": "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-057",
+   "date": "2025-09-22",
+   "headline": "White House backs Homan after report he accepted cash",
+   "status": "Allegation",
+   "category": "Bribery allegations",
+   "entities": [
+    "FBI",
+    "Tom Homan",
+    "White House"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "MSNBC first reported Saturday that Homan had accepted cash during a 2024 encounter with undercover agents who were posing as businesspeople seeking government contracts that Homan suggested he could help them get in a second Trump term.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "White House backs 'border czar' Tom Homan after reports he accepted cash during an undercover FBI probe last year",
+    "url": "https://www.pbs.org/newshour/politics/white-house-backs-border-czar-tom-homan-after-reports-he-accepted-cash-during-an-undercover-fbi-probe-last-year",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-058",
+   "date": "2025-09-24",
+   "headline": "Judge: fired inspectors general can't be reinstated",
+   "status": "Court ruling",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Inspectors general"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A federal judge determined the removed inspectors general could not show irreparable harm.",
+   "source": {
+    "publisher": "Government Executive",
+    "title": "Fired watchdogs can’t be reinstated despite Trump’s ‘obvious’ law breaking, court decides  - Government Executive",
+    "url": "https://www.govexec.com/oversight/2025/09/fired-watchdogs-cant-be-reinstated-despite-trumps-obvious-law-breaking-court-decides/408387/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-059",
+   "date": "2025-09-25",
+   "headline": "James Comey indicted after Trump pressure",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "James Comey",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The president recently suggested the attorney general should prosecute Comey and other prominent critics. Comey was charged with making a false statement and obstruction.",
+   "source": {
+    "publisher": "NBC News",
+    "title": "Former FBI Director James Comey indicted after pressure from Trump",
+    "url": "https://www.nbcnews.com/politics/justice-department/justice-department-charges-james-comey-lying-congress-rcna233581",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-060",
+   "date": "2025-09-25",
+   "headline": "Trump post pressuring Bondi to charge enemies posted publicly",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Donald Trump",
+    "Pam Bondi",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "WASHINGTON — President Donald Trump intended his recent Truth Social post imploring Attorney General Pam Bondi to take legal action against his opponents as a direct message, according to a Trump administration official",
+   "source": {
+    "publisher": "NBC News",
+    "title": "Trump accidentally posted message pressuring Pam Bondi to charge his enemies, source says",
+    "url": "https://www.nbcnews.com/politics/justice-department/trump-accidentally-posted-message-pressuring-pam-bondi-to-charge-enemies-rcna236830",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-061",
+   "date": "2025-10-09",
+   "headline": "Letitia James indicted",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Letitia James",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "New York Attorney General Letitia James was indicted Thursday in Alexandria, Virginia, as President Donald Trump’s Justice Department continues to pursue charges against his political opponents, two sources familiar with the matter told CNN.",
+   "source": {
+    "publisher": "CNN",
+    "title": "Letitia James, the New York attorney general who defeated Trump in court, indicted by Justice Department",
+    "url": "https://www.cnn.com/2025/10/09/politics/letitia-james-grand-jury-trump-indictment",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-062",
+   "date": "2025-10-14",
+   "headline": "John Bolton indicted",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "John Bolton",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A federal grand jury indicted former national security adviser John Bolton on Thursday, making him the third critic of President Donald Trump to face criminal charges in recent weeks",
+   "source": {
+    "publisher": "NBC News",
+    "title": "Former Trump national security adviser John Bolton indicted on criminal charges",
+    "url": "https://www.nbcnews.com/politics/justice-department/john-bolton-indicted-trump-rcna236983",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-063",
+   "date": "2025-10-15",
+   "headline": "White House dinner for ballroom donors",
+   "status": "Documented fact",
+   "category": "Donors & access",
+   "entities": [
+    "Donald Trump",
+    "White House"
+   ],
+   "amount_usd": 200000000,
+   "excerpt": "By Kit Maher, Kristen Holmes, Alejandra Jaramillo, CNN (CNN) — President Donald Trump hosted several high-dollar donors and investors for a “Legacy Dinner” in recognition of their support for his $200 million ballroom project at the White House on Wednesday night. Construction on the…",
+   "source": {
+    "publisher": "CNN (via KION)",
+    "title": "Trump hosts White House dinner for ballroom donors",
+    "url": "https://kioncentralcoast.com/politics/cnn-us-politics/2025/10/15/trump-hosts-white-house-dinner-for-ballroom-donors/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-064",
+   "date": "2025-10-17",
+   "headline": "Trump commutes George Santos's sentence",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "George Santos"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The disgraced New York Republican was sentenced to more than seven years in prison after pleading guilty to a litany of federal charges, including wire fraud and identity theft.",
+   "source": {
+    "publisher": "NPR (via KHSU)",
+    "title": "President Trump commutes the prison sentence of George Santos",
+    "url": "https://www.khsu.org/2025-10-17/president-trump-commutes-the-prison-sentence-of-george-santos",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-065",
+   "date": "2025-10-21",
+   "headline": "Trump seeks $230M from DOJ over past investigations",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": 230000000,
+   "excerpt": "Here's a look at what President Trump has said about his plan to seek $230 million from the Justice Department as a settlement for previous investigations he has faced.",
+   "source": {
+    "publisher": "ABC News",
+    "title": "Here's what Trump has said about seeking $230M settlement from DOJ",
+    "url": "https://abcnews.com/US/trump-seeking-230m-settlement-doj/story?id=126772259",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-066",
+   "date": "2025-10-23",
+   "headline": "Trump pardons Binance founder Changpeng Zhao",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Binance",
+    "Changpeng Zhao"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Zhao served prison time after failing to stop criminals from using the platform to move money connected to child sex abuse, drug trafficking and terrorism.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Trump pardons Binance founder Changpeng Zhao",
+    "url": "https://www.pbs.org/newshour/politics/trump-pardons-binance-founder-changpeng-zhao",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-067",
+   "date": "2025-10-23",
+   "headline": "FactCheck.org examines Trump's claims on the Zhao pardon",
+   "status": "Official finding",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Binance",
+    "Changpeng Zhao",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "In defending his Oct. 23 pardon of Binance founder Changpeng Zhao, President Donald Trump claimed that Zhao was the victim of a Biden administration \"witch hunt.\" We'll look at the basis of the Zhao case, Trump's claims about the Biden administration's prosecution of Zhao and concerns about…",
+   "source": {
+    "publisher": "FactCheck.org",
+    "title": "Addressing Trump's Claims About the Pardon of Binance Founder",
+    "url": "https://www.factcheck.org/2025/11/addressing-trumps-claims-about-the-pardon-of-binance-founder/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-068",
+   "date": "2025-10-25",
+   "headline": "CBS: what ballroom donors stand to gain from the government",
+   "status": "Documented fact",
+   "category": "Donors & access",
+   "entities": [
+    "Ballroom donors",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Dozens of companies and wealthy individuals have given money toward President Trump",
+   "source": {
+    "publisher": "CBS News",
+    "title": "What donors to Trump's White House ballroom stand to gain from the federal government",
+    "url": "https://www.cbsnews.com/news/trump-ballroom-donors-white-house-stand-to-gain",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-069",
+   "date": "2025-10-25",
+   "headline": "Public Citizen: ballroom donors feast on federal funds",
+   "status": "Allegation",
+   "category": "Donors & access",
+   "entities": [
+    "Ballroom donors",
+    "Donald Trump",
+    "Public Citizen"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "",
+   "source": {
+    "publisher": "Public Citizen",
+    "title": "Banquet of Greed: Trump Ballroom Donors Feast on Federal Funds and Favors",
+    "url": "https://www.citizen.org/article/banquet-of-greed-trump-ballroom-donors-feast-on-federal-funds-and-favors/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-070",
+   "date": "2025-10-30",
+   "headline": "Fannie Mae ethics officials fired",
+   "status": "Documented fact",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Bill Pulte",
+    "Fannie Mae"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The dismissals come after the chief ethics officer was recently pushed out, according to people familiar with the matter.",
+   "source": {
+    "publisher": "The Wall Street Journal",
+    "title": "Exclusive | Trump Administration Fires Fannie Mae Ethics Officials",
+    "url": "https://www.wsj.com/politics/policy/trump-administration-fires-fannie-mae-ethics-officials-88a0684a",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-071",
+   "date": "2025-10-31",
+   "headline": "Judge blocks proof-of-citizenship rule on voter form",
+   "status": "Court ruling",
+   "category": "Elections & courts",
+   "entities": [],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Donald Trump’s request to add a documentary proof of citizenship requirement to the federal voter registration form cannot be enforced, a federal judge ruled Friday.",
+   "source": {
+    "publisher": "CNN",
+    "title": "Federal judge rules Trump can’t require citizenship proof on federal voting form",
+    "url": "https://www.cnn.com/2025/10/31/politics/judge-blocks-trump-citizenship-proof-voting-form?cid=external-feeds_iluminar_meta",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-072",
+   "date": "2025-11-07",
+   "headline": "Judge permanently blocks Guard deployment to Portland",
+   "status": "Court ruling",
+   "category": "Misuse of office",
+   "entities": [
+    "Karin Immergut",
+    "National Guard"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "In her ruling, U.S. District Court Judge Karin Immergut found President Trump “did not have a lawful basis to federalize the National Guard.”",
+   "source": {
+    "publisher": "Oregon Public Broadcasting",
+    "title": "Federal judge permanently blocks Trump from deploying National Guard to Portland",
+    "url": "https://www.opb.org/article/2025/11/07/portland-oregon-national-guard-trump-politics-karin-immergut/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-073",
+   "date": "2025-11-10",
+   "headline": "Pardons for Giuliani and others tied to 2020 election efforts",
+   "status": "Documented fact",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Ed Martin",
+    "Rudy Giuliani"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Government pardon attorney Ed Martin posted on social media a signed proclamation of the pardons.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Trump pardons Rudy Giuliani and others who backed efforts to overturn 2020 election, official says",
+    "url": "https://www.pbs.org/newshour/politics/trump-pardons-rudy-giuliani-and-others-who-backed-efforts-to-overturn-2020-election-official-says",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-074",
+   "date": "2025-11-14",
+   "headline": "ProPublica: Noem-tied firm got a piece of a $220M DHS ad campaign",
+   "status": "Allegation",
+   "category": "Contracts & procurement",
+   "entities": [
+    "DHS",
+    "Kristi Noem"
+   ],
+   "amount_usd": 220000000,
+   "excerpt": "The company is run by the husband of Noem’s chief DHS spokesperson and has personal and business ties to Noem and her aides. DHS invoked the “emergency” at the border to skirt competitive bidding rules for the taxpayer-funded campaign.",
+   "source": {
+    "publisher": "ProPublica",
+    "title": "Kristi Noem-Tied Firm Secretly Got Piece of $220 Million DHS Campaign",
+    "url": "https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-075",
+   "date": "2025-11-18",
+   "headline": "Court blocks Texas House map",
+   "status": "Court ruling",
+   "category": "Elections & courts",
+   "entities": [
+    "Texas"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A federal court Tuesday blocked Texas from using its newly drawn congressional map in next year’s midterms, ruling that the map is likely an unconstitutional racial gerrymander.",
+   "source": {
+    "publisher": "CNN",
+    "title": "Federal court bars Texas from using new Republican-friendly US House map in midterms",
+    "url": "https://www.cnn.com/2025/11/18/politics/texas-redistricting-trump-court-ruling?cid=external-feeds_iluminar_meta",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-076",
+   "date": "2025-11-18",
+   "headline": "Supreme Court lets Texas use Trump-backed map",
+   "status": "Court ruling",
+   "category": "Elections & courts",
+   "entities": [
+    "Texas"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Supreme Court on Thursday allowed Texas to use a congressional map that will boost President Donald Trump’s effort to keep Republicans in control of Congress, blocking a lower court decision that found the new boundaries were likely unconstitutional because they were drawn based on race.",
+   "source": {
+    "publisher": "CNN",
+    "title": "Supreme Court allows Texas to use Trump-backed congressional map in midterms",
+    "url": "https://www.cnn.com/2025/12/04/politics/supreme-court-allows-texas-to-use-trump-backed-congressional-map-in-midterms?cid=external-feeds_iluminar_meta",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-077",
+   "date": "2025-11-24",
+   "headline": "Judge dismisses Comey and James cases over prosecutor appointment",
+   "status": "Court ruling",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "James Comey",
+    "Letitia James",
+    "Lindsey Halligan",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The rulings​ from U.S. District Judge Cameron Currie are a significant victory for former FBI Director James Comey and New York Attorney General Letitia James.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Judge dismisses James Comey and Letitia James cases, finding prosecutor's appointment invalid",
+    "url": "https://www.cbsnews.com/news/james-comey-case-dismissed-judge-lindsey-halligan",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-078",
+   "date": "2025-11-25",
+   "headline": "Lawmakers call for probe of Noem-tied firm's ad contract",
+   "status": "Ongoing investigation",
+   "category": "Contracts & procurement",
+   "entities": [
+    "DHS",
+    "Kristi Noem"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Homeland Security Secretary Kristi Noem has come under fire after allegations that a Republican consulting firm with ties to her and department leadersh...",
+   "source": {
+    "publisher": "Government Executive",
+    "title": "Lawmakers call for probe of how firm tied to Kristi Noem got piece of $220M DHS ad contracts - Government Executive",
+    "url": "https://www.govexec.com/oversight/2025/11/lawmakers-call-probe-how-firm-tied-kristi-noem-got-piece-220m-dhs-ad-contracts/409786/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-079",
+   "date": "2025-11-30",
+   "headline": "TechCrunch: how David Sacks might profit from his AI and crypto role",
+   "status": "Allegation",
+   "category": "Conflicts of interest",
+   "entities": [
+    "David Sacks"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "David Sacks’ role as President Donald Trump’s artificial intelligence and crypto czar could work out very well for his investments, according to a new report. However, Sacks fired back, calling the story a \"nothing burger.\"",
+   "source": {
+    "publisher": "TechCrunch",
+    "title": "New report examines how David Sacks might profit from Trump administration role",
+    "url": "https://techcrunch.com/2025/11/30/new-report-examines-how-david-sacks-might-profit-from-trump-administration-role/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-080",
+   "date": "2025-12-04",
+   "headline": "GAO opens probe of FHFA director Bill Pulte",
+   "status": "Ongoing investigation",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Bill Pulte",
+    "FHFA",
+    "GAO"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The GAO has accepted a request from Senate Democrats to investigate Federal Housing Finance Agency Director Bill Pulte.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Congressional watchdog opens probe into Trump housing finance head Bill Pulte",
+    "url": "https://www.cbsnews.com/news/congressional-watchdog-probe-bill-pulte-fhfa-head",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-081",
+   "date": "2025-12-05",
+   "headline": "Pentagon IG: Hegseth did not comply with policy on Signal use",
+   "status": "Official finding",
+   "category": "Misuse of office",
+   "entities": [
+    "Pentagon Inspector General",
+    "Pete Hegseth"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The report concluded that the secretary “did not comply” with Defense Department policy when he “sent sensitive, nonpublic, operational information” on the messaging app.",
+   "source": {
+    "publisher": "Lawfare",
+    "title": "Pentagon Inspector General Releases Report on Hegseth’s Signal Use",
+    "url": "https://www.lawfaremedia.org/article/pentagon-inspector-general-releases-report-on-hegseth-s-signal-use",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-082",
+   "date": "2025-12-22",
+   "headline": "ProPublica: Blanche shut down crypto enforcement while holding crypto",
+   "status": "Allegation",
+   "category": "Conflicts of interest",
+   "entities": [
+    "Todd Blanche",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The second-highest official at the DOJ, Todd Blanche rose to prominence as Trump’s personal defense attorney. His actions violated the federal conflicts of interest law and his ethics agreement, experts told ProPublica.",
+   "source": {
+    "publisher": "ProPublica",
+    "title": "Todd Blanche Shut Down Crypto Enforcement While Holding Crypto Assets",
+    "url": "https://www.propublica.org/article/todd-blanche-crypto-doj-trump",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-083",
+   "date": "2026-01-12",
+   "headline": "DOJ subpoenas Federal Reserve over building renovations",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Federal Reserve",
+    "Jerome Powell",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The subpoenas threatened a criminal indictment related to Jerome Powell",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Powell says the Federal Reserve was served DOJ subpoenas over building renovations",
+    "url": "https://www.cbsnews.com/news/doj-subpoenas-federal-reserve-building-renovations-jerome-powell",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-084",
+   "date": "2026-01-29",
+   "headline": "Miami lawsuit says IRS and Treasury failed to prevent leak of Trump tax records",
+   "status": "Allegation",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "IRS",
+    "U.S. Treasury"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Miami federal court lawsuit says the IRS and Treasury failed to prevent the leak of Trump's tax records by former IRS employee Charles Littlejohn.",
+   "source": {
+    "publisher": "CNBC",
+    "title": "",
+    "url": "https://www.cnbc.com/2026/01/29/trump-sues-irs-and-treasury-for-10-billion-over-leak-of-tax-records.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-085",
+   "date": "2026-02-02",
+   "headline": "NYT: Emirati investor bought 49% stake in Trump crypto firm",
+   "status": "Allegation",
+   "category": "Crypto & family business",
+   "entities": [
+    "Trump family",
+    "UAE",
+    "World Liberty Financial"
+   ],
+   "amount_usd": 500000000,
+   "excerpt": "An Emirati sheikh invested USD 500 million in a Trump family crypto firm days before Donald Trump’s second inauguration, later securing White House approval to import advanced AI chips despite national security concerns, the Wall Street Journal has reported.",
+   "source": {
+    "publisher": "Polskie Radio",
+    "title": "Emirati sheikh bought 49% stake in Trump firm, gained access to AI chips: WSJ - English Section",
+    "url": "https://polskieradio.pl/395/7785/Artykul/3642216,emirati-sheikh-bought-49-stake-in-trump-firm-gained-access-to-ai-chips-wsj",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-086",
+   "date": "2026-02-02",
+   "headline": "Official alleges Gabbard tried to bury a whistleblower complaint",
+   "status": "Allegation",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Office of the DNI",
+    "Tulsi Gabbard"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A U.S. intelligence official has alleged wrongdoing by National Intelligence Director Tulsi Gabbard in a whistleblower complaint filed last year, according to the official’s lawyer and Gabbard’s office",
+   "source": {
+    "publisher": "NBC News",
+    "title": "Tulsi Gabbard accused of trying to 'bury' whistleblower complaint",
+    "url": "https://www.nbcnews.com/politics/trump-administration/tulsi-gabbard-accused-trying-bury-whistleblower-complaint-rcna257096",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-087",
+   "date": "2026-02-12",
+   "headline": "Judge blocks Pentagon from punishing Sen. Kelly",
+   "status": "Court ruling",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "Mark Kelly",
+    "Pentagon",
+    "Richard Leon"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "U.S. District Judge Richard Leon ruled that Pentagon officials violated Kelly's First Amendment free speech rights and “threatened the constitutional liberties of millions of military retirees.”",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Judge temporarily blocks Pentagon from punishing Sen. Kelly for call to resist unlawful orders",
+    "url": "https://www.pbs.org/newshour/amp/politics/judge-temporarily-blocks-pentagon-from-punishing-sen-kelly-for-call-to-resist-unlawful-orders",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-088",
+   "date": "2026-02-17",
+   "headline": "CLC alleges foreign billionaire seeking pardon funneled money to Trump allies",
+   "status": "Allegation",
+   "category": "Pardons & clemency",
+   "entities": [
+    "Campaign Legal Center"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "On February 17, 2026, Campaign Legal Center (CLC) filed a complaint with the Federal Election Commission (FEC) alleging that Julio Herrera Velutini, a",
+   "source": {
+    "publisher": "Campaign Legal Center",
+    "title": "CLC Alleges Foreign Billionaire Seeking Pardon Funneled Millions to Trump Super PAC | Campaign Legal Center",
+    "url": "https://campaignlegal.org/document/clc-alleges-foreign-billionaire-seeking-pardon-funneled-millions-trump-super-pac",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-089",
+   "date": "2026-02-25",
+   "headline": "Durbin seeks probe of Kash Patel's use of FBI aircraft",
+   "status": "Allegation",
+   "category": "Misuse of office",
+   "entities": [
+    "Dick Durbin",
+    "FBI",
+    "Kash Patel"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "U.S. Sen. Dick Durbin (D-IL) is calling for an investigation into FBI Director Kash Patel for what he calls",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Durbin pushes for probe of Patel's \"excessive use\" of FBI aircraft after celebration with Olympic hockey team - CBS Chicago",
+    "url": "https://www.cbsnews.com/chicago/news/dick-durbin-investigation-kash-patel-fbi-aircraft-olympics",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-090",
+   "date": "2026-03-05",
+   "headline": "CLC asks DOJ for inquiry into Patel's trips",
+   "status": "Ongoing investigation",
+   "category": "Misuse of office",
+   "entities": [
+    "Campaign Legal Center",
+    "FBI",
+    "Kash Patel"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "On March 4, 2026, Campaign Legal Center (CLC) filed a complaint with the U.S. Department of Justice (DOJ) Office of the Inspector General (OIG) requesting an",
+   "source": {
+    "publisher": "Campaign Legal Center",
+    "title": "CLC Calls for Inquiry Into Multiple Trips by FBI Director Kash Patel | Campaign Legal Center",
+    "url": "https://campaignlegal.org/update/clc-calls-inquiry-multiple-trips-fbi-director-kash-patel",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-091",
+   "date": "2026-03-05",
+   "headline": "Democrats press Lutnick on Epstein ties and rare-earth conflicts",
+   "status": "Allegation",
+   "category": "Conflicts of interest",
+   "entities": [
+    "Department of Commerce",
+    "Howard Lutnick"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Commerce Secretary Howard Lutnick is in the hot seat on everything from his relationship with sex offender Jeffrey Epstein.",
+   "source": {
+    "publisher": "WJLA",
+    "title": "On Capitol Hill, Democrats press Lutnick on Epstein ties and rare earth conflicts",
+    "url": "https://www.wjla.com/news/nation-world/the-heat-is-on-commerce-secretary-lutnick-over-epstein-familys-tariff-refund-wagers",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-092",
+   "date": "2026-03-08",
+   "headline": "Judge: Kari Lake acted illegally at Voice of America",
+   "status": "Court ruling",
+   "category": "Misuse of office",
+   "entities": [
+    "Kari Lake",
+    "Voice of America"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A judge invalidated Kari Lake's efforts to dismantle Voice of America and enact sweeping layoffs there because she was not eligible for the position.",
+   "source": {
+    "publisher": "Yahoo News",
+    "title": "Judge says Kari Lake acted illegally as CEO of Voice of America",
+    "url": "https://www.yahoo.com/news/articles/judge-says-kari-lake-acted-215701498.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-093",
+   "date": "2026-03-11",
+   "headline": "Democrats flag pattern of wins for Brad Bondi's clients",
+   "status": "Allegation",
+   "category": "Conflicts of interest",
+   "entities": [
+    "Brad Bondi",
+    "Pam Bondi",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Their letter alleges a pattern of favorable outcomes for Brad Bondi's clients.",
+   "source": {
+    "publisher": "AOL / NY Post",
+    "title": "Dems call for probe into 'troubling pattern' of legal wins for Pam Bondi's brother - AOL",
+    "url": "https://www.aol.com/articles/dems-call-probe-troubling-pattern-142227408.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-094",
+   "date": "2026-04-02",
+   "headline": "Inspector general probes DHS contracts under Noem and Lewandowski",
+   "status": "Ongoing investigation",
+   "category": "Contracts & procurement",
+   "entities": [
+    "Corey Lewandowski",
+    "DHS",
+    "Kristi Noem"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "IG investigators have also been \"systematically obstructed\" from lines of inquiry, sources told The Post.",
+   "source": {
+    "publisher": "AOL / NY Post",
+    "title": "Watchdog probes DHS contracts under Kristi Noem, Corey Lewandowski — including for $220M ads that got her canned - AOL",
+    "url": "https://www.aol.com/news/watchdog-probes-dhs-contracts-under-184658490.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-095",
+   "date": "2026-04-28",
+   "headline": "Comey indicted again",
+   "status": "Documented fact",
+   "category": "Retaliation & weaponization",
+   "entities": [
+    "James Comey",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Former FBI Director James Comey is again facing federal charges after the government",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Comey indicted again on charges stemming from Instagram post",
+    "url": "https://www.cbsnews.com/news/james-comey-indicted-again-by-justice-dept/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-096",
+   "date": "2026-05-14",
+   "headline": "Ethics filing reveals thousands of Trump stock trades",
+   "status": "Documented fact",
+   "category": "Insider trading questions",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "President Donald Trump disclosed a flurry of at least $220 million in financial transactions earlier this year in the securities of major U.S. companies, according to two new financial disclosure forms released Thursday by the U.S.",
+   "source": {
+    "publisher": "NBC News",
+    "title": "Trump ethics filing reveals thousands of trades tied to U.S. stocks",
+    "url": "https://www.nbcnews.com/business/business-news/trump-ethics-filing-reveals-thousands-trades-tied-us-stocks-rcna345197",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-097",
+   "date": "2026-05-18",
+   "headline": "DOJ creates $1.776B \"Anti-Weaponization Fund\"",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "U.S. Department of Justice"
+   ],
+   "amount_usd": 1776000000,
+   "excerpt": "The Justice Department announced it was establishing a $1.776 billion “Anti-Weaponization Fund” after President Trump moved to dismiss a $10 billion lawsuit against the IRS over his leaked tax returns.",
+   "source": {
+    "publisher": "NBC News",
+    "title": "DOJ sets up $1.8B ‘anti-weaponization’ fund after Trump drops IRS lawsuit",
+    "url": "https://www.nbcnews.com/politics/donald-trump/trump-voluntarily-drops-10-billion-lawsuit-irs-leaked-tax-records-rcna345193",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-098",
+   "date": "2026-05-19",
+   "headline": "Government agrees to drop tax claims against Trump",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "IRS"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The one-page document posted to the Department of Justice website Tuesday says the U.S. is “forever barred and precluded” from examining or prosecuting Trump, his sons and the Trump organization’s current tax issues.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "U.S. government agrees to drop tax claims against Trump in broadening of IRS lawsuit settlement",
+    "url": "https://www.pbs.org/newshour/politics/u-s-government-agrees-to-drop-tax-claims-against-trump-in-broadening-of-irs-lawsuit-settlement",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-099",
+   "date": "2026-05-19",
+   "headline": "Trump settles $10B IRS suit",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "IRS"
+   ],
+   "amount_usd": 10000000000,
+   "excerpt": "President Trump had accused the Treasury Department and IRS of unlawfully allowing a government contractor to leak his tax returns and those of his sons and company.",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Trump settles $10 billion lawsuit against IRS over tax returns, sets up $1.7 billion fund for claims of \"weaponization\"",
+    "url": "https://www.cbsnews.com/news/trump-settles-10-billion-lawsuit-against-irs/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-100",
+   "date": "2026-05-19",
+   "headline": "Settlement bars IRS from investigating Trump and family for past issues",
+   "status": "Documented fact",
+   "category": "Settlements & payouts",
+   "entities": [
+    "Donald Trump",
+    "IRS"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Internal Revenue Service can’t bring claims against President Donald Trump, his family or businesses for past tax issues, according to additional terms added Tuesday to the settlement the Justice Department reached with Trump to resolve his $10 billion lawsuit against the IRS.",
+   "source": {
+    "publisher": "CNN",
+    "title": "New settlement term bars IRS from investigating Trump, his family for past tax issues",
+    "url": "https://www.cnn.com/2026/05/19/politics/irs-barred-investigating-trump-new-settlement-term",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-101",
+   "date": "2026-06-09",
+   "headline": "Trump family backs $12,000 UFC coins",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Trump family",
+    "UFC"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The medallions, which come in a case featuring Trump",
+   "source": {
+    "publisher": "HuffPost",
+    "title": "Trump Family Backs $12,000 UFC Coins Ahead Of White House Fight | HuffPost Latest News",
+    "url": "https://www.huffpost.com/entry/trump-organization-ufc-selling-freedom-250-coins_n_6a26db25e4b0626f4fe031e5",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-102",
+   "date": "2026-06-10",
+   "headline": "Judge backs SpaceX wildlife-refuge land swap",
+   "status": "Court ruling",
+   "category": "Conflicts of interest",
+   "entities": [
+    "Elon Musk",
+    "SpaceX"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A judge just ruled in favor of SpaceX's push to trade land with the federal government to acquire over 700 acres in the Lower Rio Grande National Wildlife Refuge.",
+   "source": {
+    "publisher": "TIME",
+    "title": "Everything You Need to Know About SpaceX's Wildlife Refuge Land Swap with the Trump Administration",
+    "url": "https://time.com/article/2026/09/23/spacex-texas-land-swap-what-to-know/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-103",
+   "date": "2026-06-19",
+   "headline": "Qatar-gifted Air Force One arrives at Andrews",
+   "status": "Documented fact",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Donald Trump",
+    "Qatar government"
+   ],
+   "amount_usd": 400000000,
+   "excerpt": "The luxury Boeing 747, initially valued at $400 million, arrived ahead of schedule on Friday. The jet caused controversy as one of the biggest foreign gifts ever received by the U.S. government.",
+   "source": {
+    "publisher": "NPR (via NHPR)",
+    "title": "Air Force One, gifted to Trump from Qatar, arrives at Joint Base Andrews | New Hampshire Public Radio",
+    "url": "https://www.nhpr.org/2026-06-19/air-force-one-gifted-to-trump-from-qatar-arrives-at-joint-base-andrews",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-104",
+   "date": "2026-06-29",
+   "headline": "Supreme Court prevents Trump from firing Fed governor",
+   "status": "Court ruling",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "Donald Trump",
+    "Federal Reserve"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "",
+   "source": {
+    "publisher": "SCOTUSblog",
+    "title": "Court prevents Trump from firing Fed governor",
+    "url": "https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-105",
+   "date": "2026-06-30",
+   "headline": "Trump reports over $1.4B income from crypto ventures",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Donald Trump",
+    "World Liberty Financial"
+   ],
+   "amount_usd": 1400000000,
+   "excerpt": "June 30 (Reuters) - U.S. President Donald Trump ⁠reported more than $1.4 billion in income from his family's crypto ventures last year, showing how Trump now derives most of his income from digital assets that have benefited from ⁠his policies, according to a review of his latest financial…",
+   "source": {
+    "publisher": "Reuters (via The Star)",
+    "title": "Trump reports over $1.4 billion in income from crypto ventures",
+    "url": "https://www.thestar.com.my/news/world/2026/07/01/trump-reports-over-14-billion-in-income-from-crypto-ventures",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": true
+  },
+  {
+   "id": "ev-106",
+   "date": "2026-06-30",
+   "headline": "Report counts about 20,000 Trump stock trades",
+   "status": "Documented fact",
+   "category": "Insider trading questions",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The president’s staggering 20,000 stock trades hang over a storied Wall Street tradition coming to the White House, along with his midterm economic pitch.",
+   "source": {
+    "publisher": "MS NOW",
+    "title": "‘Very fitting:’ Trump brings stock exchanges to White House after financial disclosures",
+    "url": "https://www.ms.now/news/trump-brings-stock-exchanges-to-white-house-after-financial-disclosures",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-107",
+   "date": "2026-08-01",
+   "headline": "Trump Media sells early access to Trump's posts",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "Donald Trump",
+    "Trump Media"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Truth Social, where Trump’s account is by far the largest, to offer users early access for up to $100,000 per month",
+   "source": {
+    "publisher": "The Guardian",
+    "title": "Trump offering early access to online posts in move seen as corruption | Donald Trump",
+    "url": "https://www.theguardian.com/us-news/2026/aug/01/trump-truth-social-early-access",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-108",
+   "date": "2026-09-04",
+   "headline": "Watchdog: ex-Labor Secretary oversaw toxic workplace",
+   "status": "Official finding",
+   "category": "Misuse of office",
+   "entities": [
+    "Department of Labor",
+    "Lori Chavez-DeRemer"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "A new watchdog report concludes that former Labor Secretary Lori Chavez-DeRemer oversaw a “toxic, intimidating and humiliating” work environment and engaged in numerous violations of department policy.",
+   "source": {
+    "publisher": "Alaska Dispatch News",
+    "title": "Watchdog report: Ex-Labor Secretary Chavez-DeRemer oversaw hostile work environment, misused funds - Anchorage Daily News",
+    "url": "https://www.adn.com/nation-world/2026/09/04/watchdog-report-ex-labor-secretary-chavez-deremer-oversaw-hostile-work-environment-misused-funds/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-109",
+   "date": "2026-09-07",
+   "headline": "WSJ: Lewandowski's power over DHS spending and side deals",
+   "status": "Allegation",
+   "category": "Contracts & procurement",
+   "entities": [
+    "Corey Lewandowski",
+    "DHS",
+    "Kristi Noem"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Kristi Noem’s close adviser effectively controlled billions in spending at Homeland Security; Lewandowski denies seeking business or playing any role in agency’s contracts.",
+   "source": {
+    "publisher": "The Wall Street Journal",
+    "title": "Chasing Side Deals, Flexing Influence: Corey Lewandowski’s Power Moves at Kristi Noem’s Department of Homeland Security",
+    "url": "https://www.wsj.com/politics/policy/corey-lewandowski-influence-dhs-43d3fe03",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-110",
+   "date": "2026-09-14",
+   "headline": "Hatch Act complaints against Blanche and Duffy",
+   "status": "Ongoing investigation",
+   "category": "Misuse of office",
+   "entities": [
+    "Office of Special Counsel",
+    "Sean Duffy",
+    "Todd Blanche"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Attorney General Todd Blanche and Transportation Secretary Sean Duffy are the latest administration officials to be accused of breaking the ethics law.",
+   "source": {
+    "publisher": "Government Executive",
+    "title": "Hatch Act complaints against Trump officials continue to pile up as investigations go on for nearly a year  - Government Executive",
+    "url": "https://www.govexec.com/oversight/2026/09/hatch-act-complaints-against-trump-officials-continue-pile-investigations-go-nearly-year/415967/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-111",
+   "date": "2026-09-22",
+   "headline": "ProPublica: FBI eyed Collins over contractor's donations",
+   "status": "Allegation",
+   "category": "Donors & access",
+   "entities": [
+    "FBI",
+    "Susan Collins"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "After the FBI caught a defense contractor’s CEO making illegal campaign contributions, it sought to launch a sweeping political bribery probe involving Collins and others. Then the second Trump administration dismantled the unit handling the inquiry.",
+   "source": {
+    "publisher": "ProPublica",
+    "title": "FBI Eyed Susan Collins Over Defense Contractor’s Donations",
+    "url": "https://www.propublica.org/article/fbi-susan-collins-navatek-campaign-donations-investigation",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-112",
+   "date": "2026-09-22",
+   "headline": "Sen. Curtis asks Judiciary to subpoena Trump Jr.",
+   "status": "Allegation",
+   "category": "Crypto & family business",
+   "entities": [
+    "Donald Trump Jr.",
+    "John Curtis",
+    "Senate Judiciary Committee"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Sen. John Curtis, R-Utah, asks the Senate Judiciary Committee to investigate Donald Trump Jr. and Hunter Biden's associations with foreign leaders.",
+   "source": {
+    "publisher": "ABC News",
+    "title": "Republican senator calls for Judiciary Committee to subpoena Donald Trump Jr. and Hunter Biden",
+    "url": "https://abcnews.com/Politics/republican-senator-calls-judiciary-committee-subpoena-donald-trump/story?id=136648436",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-113",
+   "date": "2026-10-05",
+   "headline": "Trump says MAGA Inc. will pay for ads praising him",
+   "status": "Allegation",
+   "category": "Misuse of office",
+   "entities": [
+    "Donald Trump",
+    "MAGA Inc."
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The New York Times reported \"Trump personally instructed his budget director to use taxpayer money for TV ads praising him and his presidency.\"",
+   "source": {
+    "publisher": "CNBC",
+    "title": "Trump says MAGA Inc. PAC to pay for TV ads that praised him",
+    "url": "https://www.cnbc.com/amp/2026/10/05/trump-ads-election.html",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-114",
+   "date": "2026-10-13",
+   "headline": "Supreme Court sides with administration in DOGE records case",
+   "status": "Court ruling",
+   "category": "Watchdogs & oversight",
+   "entities": [
+    "CREW",
+    "DOGE"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "The Trump administration argues that DOGE is exempt from FOIA’s requirements as a presidential advisory body.",
+   "source": {
+    "publisher": "PBS News",
+    "title": "Supreme Court sides with Trump administration in lawsuit seeking records on Elon Musk's DOGE",
+    "url": "https://www.pbs.org/newshour/politics/supreme-court-sides-with-trump-administration-in-lawsuit-seeking-records-on-elon-musks-doge",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-115",
+   "date": "2026-10-21",
+   "headline": "CLC files FEC complaint over MAGA Inc. spending",
+   "status": "Allegation",
+   "category": "Misuse of office",
+   "entities": [
+    "Campaign Legal Center",
+    "Donald Trump",
+    "MAGA Inc."
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "In September 2026, Campaign Legal Center filed a complaint with the Federal Election Commission (FEC) alleging that President Donald Trump broke federal",
+   "source": {
+    "publisher": "Campaign Legal Center",
+    "title": "President Trump Must Be Held Accountable for Illegally Directing MAGA Inc.’s Spending | Campaign Legal Center",
+    "url": "https://campaignlegal.org/update/president-trump-must-be-held-accountable-illegally-directing-maga-incs-spending",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-116",
+   "date": "2026-10-22",
+   "headline": "Book excerpt alleges Kushner access to Middle East funds",
+   "status": "Allegation",
+   "category": "Gifts & emoluments",
+   "entities": [
+    "Jared Kushner"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "An excerpt from an upcoming book claims Kushner had access to alleged Middle Eastern",
+   "source": {
+    "publisher": "CBS News",
+    "title": "Jared Kushner pushes back on report involving hacked phone, spies, billion-dollar transfer",
+    "url": "https://www.cbsnews.com/news/jared-kushner-pushes-back-report-hacked-phone-spies-transfer/",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-117",
+   "date": "2026-11-10",
+   "headline": "Whistleblowers say construction records are being destroyed",
+   "status": "Allegation",
+   "category": "Misuse of office",
+   "entities": [
+    "Department of the Interior"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "House Democrats are demanding that the Interior department retain documents related to President Donald Trump’s construction projects around Washington after whistleblowers warned that key paperwork has already been destroyed before Democrats take power, congressional sources tell CNN.",
+   "source": {
+    "publisher": "CNN",
+    "title": "Trump’s pet project documents being destroyed, whistleblowers say",
+    "url": "https://www.cnn.com/2026/11/10/politics/trump-building-investigation-democrats-house-natural-resources",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-118",
+   "date": "2026-11-20",
+   "headline": "Judge blocks Trump's triumphal arch",
+   "status": "Court ruling",
+   "category": "Misuse of office",
+   "entities": [
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Virginia judge says the US president’s pet project ​is ​a ‘rushed job’ ​that ‌lacks ​legal basis",
+   "source": {
+    "publisher": "The Guardian",
+    "title": "Construction of ⁠Trump’s ‌proposed ‘triumphal arch’ blocked by judge | Donald Trump",
+    "url": "https://www.theguardian.com/us-news/2026/nov/20/trump-arch-blocked-judge",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  },
+  {
+   "id": "ev-119",
+   "date": "2026-11-22",
+   "headline": "Meme-coin holders attend Trump dinner",
+   "status": "Documented fact",
+   "category": "Crypto & family business",
+   "entities": [
+    "$TRUMP meme coin",
+    "Donald Trump"
+   ],
+   "amount_usd": null,
+   "amount_checked_in_source": null,
+   "excerpt": "Trump's meme coin dinners have sparked intense controversy. These two guests attended his latest on Sunday — and agreed to provide NPR inside access.",
+   "source": {
+    "publisher": "NPR",
+    "title": "They attended Trump’s meme coin dinner.  It didn't go well : NPR",
+    "url": "https://www.npr.org/2026/11/24/nx-s1-6051604/trump-crypto-corruption-meme-coin-dinner",
+    "checked": "2026-12-03",
+    "http": 200
+   },
+   "amount_in_source": null
+  }
+ ]
+}
